@@ -1,19 +1,19 @@
 {
-  "publishedAtUtc": "2026-11-29T15:43:06Z",
+  "publishedAtUtc": "2026-11-29T15:43:52Z",
   "rows": [
+    {
+      "displayName": "MR Frogǃ",
+      "walletValue": 52300.0
+    },
     {
       "displayName": "kevin87311221",
       "walletValue": 47019.0
-    },
-    {
-      "displayName": "MR Frogǃ",
-      "walletValue": 27600.0
     }
   ],
   "staffRows": [
     {
       "displayName": "FIZZIᄊ",
-      "walletValue": 1356994.0
+      "walletValue": 1384994.0
     },
     {
       "displayName": "Ajax_ajx",
