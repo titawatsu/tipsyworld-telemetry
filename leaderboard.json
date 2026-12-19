@@ -1,13 +1,13 @@
 {
-  "publishedAtUtc": "2026-12-19T17:58:50Z",
+  "publishedAtUtc": "2026-12-19T17:59:11Z",
   "rows": [
     {
       "displayName": "MR Frogǃ",
-      "walletValue": 50500.0
+      "walletValue": 48500.0
     },
     {
       "displayName": "kevin87311221",
-      "walletValue": 31519.0
+      "walletValue": 30519.0
     },
     {
       "displayName": "NONI_N20",
@@ -26,6 +26,10 @@
     {
       "displayName": "IRIS。",
       "walletValue": 135600.0
+    },
+    {
+      "displayName": "Esméฺ",
+      "walletValue": 400.0
     }
   ]
 }
