@@ -1,35 +1,35 @@
 {
-  "publishedAtUtc": "2026-12-19T18:10:37Z",
+  "publishedAtUtc": "2026-12-19T18:14:22Z",
   "rows": [
     {
       "displayName": "MR Frogǃ",
-      "walletValue": 5188500.0
+      "walletValue": 4998500.0
+    },
+    {
+      "displayName": "kevin87311221",
+      "walletValue": 189509.0
     },
     {
       "displayName": "NONI_N20",
       "walletValue": 20790.0
-    },
-    {
-      "displayName": "kevin87311221",
-      "walletValue": 109.0
     }
   ],
   "staffRows": [
     {
       "displayName": "FIZZIᄊ",
-      "walletValue": 1406594.0
+      "walletValue": 1393594.0
     },
     {
       "displayName": "Ajax_ajx",
-      "walletValue": 433369.0
+      "walletValue": 436969.0
     },
     {
       "displayName": "IRIS。",
-      "walletValue": 111000.0
+      "walletValue": 110300.0
     },
     {
       "displayName": "Esméฺ",
-      "walletValue": 26500.0
+      "walletValue": 16500.0
     }
   ]
 }
